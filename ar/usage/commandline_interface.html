@@ -1,1 +1,223 @@
-<!doctype html><title>Redirecting to: /unvt-charites/usage/commandline_interface.html</title><meta http-equiv="refresh" content="0;url=/unvt-charites/usage/commandline_interface.html"><meta name="robots" content="noindex"><link rel="canonical" href="https://yuiseki.github.io/unvt-charites/usage/commandline_interface.html"><body>	<a href="/unvt-charites/usage/commandline_interface.html">Redirecting from <code>/unvt-charites/ar/usage/commandline_interface.html</code> to <code>/unvt-charites/usage/commandline_interface.html</code></a></body>
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="ar" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commandline Interface &mdash; charites 0.2.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=772bc2a4"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/translations.js?v=87cb2081"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="بحث" href="../search.html" />
+    <link rel="next" title="Examples" href="examples.html" />
+    <link rel="prev" title="Usage" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            charites
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../install/index.html">Installing Charites</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Usage</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Commandline Interface</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#help">Help</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#checking-version">Checking version</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#inititalize-style-yml">Inititalize <cite>style.yml</cite></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#convert-existing-style-json">Convert existing <cite>style.json</cite></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#build-style-json-from-style-yml">Build <cite>style.json</cite> from <cite>style.yml</cite></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#realtime-editor-on-browser">Realtime editor on browser</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example2.html">Example 2: Import existing style.json and edit it with charites</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../development/index.html">Development</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">charites</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Usage</a></li>
+      <li class="breadcrumb-item active">Commandline Interface</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/unvt/charites/blob/main/docs/source/usage/commandline_interface.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="commandline-interface">
+<h1>Commandline Interface<a class="headerlink" href="#commandline-interface" title="Link to this heading"></a></h1>
+<section id="help">
+<h2>Help<a class="headerlink" href="#help" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>charites<span class="w"> </span><span class="nb">help</span>
+Usage:<span class="w"> </span>charites<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span><span class="o">[</span>command<span class="o">]</span>
+
+Options:
+-v,<span class="w"> </span>--version<span class="w">                           </span>output<span class="w"> </span>the<span class="w"> </span>version<span class="w"> </span>number
+-h,<span class="w"> </span>--help<span class="w">                              </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+
+Commands:
+init<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;file&gt;<span class="w">                   </span>initialize<span class="w"> </span>a<span class="w"> </span>style<span class="w"> </span>YAML
+convert<span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>destination<span class="o">]</span><span class="w">          </span>convert<span class="w"> </span>the<span class="w"> </span>style<span class="w"> </span>JSON<span class="w"> </span>to<span class="w"> </span>YAML
+build<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>destination<span class="o">]</span><span class="w">  </span>build<span class="w"> </span>a<span class="w"> </span>style<span class="w"> </span>JSON<span class="w"> </span>from<span class="w"> </span>the<span class="w"> </span>YAML
+serve<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;source&gt;<span class="w">                </span>serve<span class="w"> </span>your<span class="w"> </span>map<span class="w"> </span>locally
+<span class="nb">help</span><span class="w"> </span><span class="o">[</span>command<span class="o">]</span><span class="w">                          </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+</pre></div>
+</div>
+</section>
+<section id="checking-version">
+<h2>Checking version<a class="headerlink" href="#checking-version" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>charites<span class="w"> </span>--version
+<span class="m">2</span>.1.0
+</pre></div>
+</div>
+</section>
+<section id="inititalize-style-yml">
+<h2>Inititalize <cite>style.yml</cite><a class="headerlink" href="#inititalize-style-yml" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>charites<span class="w"> </span>init<span class="w"> </span>-h
+Usage:<span class="w"> </span>charites<span class="w"> </span>init<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;file&gt;
+
+initialize<span class="w"> </span>a<span class="w"> </span>style<span class="w"> </span>YAML
+
+Options:
+-t,<span class="w"> </span>--tilejson-urls<span class="w"> </span>&lt;tilejson_urls&gt;<span class="w">          </span>an<span class="w"> </span>URL<span class="w"> </span><span class="k">for</span><span class="w"> </span>TileJSON.<span class="w"> </span>It<span class="w"> </span>will<span class="w"> </span>create<span class="w"> </span>empty<span class="w"> </span>layers<span class="w"> </span>from<span class="w"> </span>vector_layers<span class="w"> </span>property<span class="w"> </span>of<span class="w"> </span>TileJSON.<span class="w"> </span>Please<span class="w"> </span>use
+<span class="w">                                            </span>comma<span class="w"> </span><span class="o">(</span>,<span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="k">case</span><span class="w"> </span>multiple<span class="w"> </span>TileJSONs<span class="w"> </span>require.
+-m,<span class="w"> </span>--metadatajson-urls<span class="w"> </span>&lt;metadatajson_urls&gt;<span class="w">  </span>an<span class="w"> </span>URL<span class="w"> </span><span class="k">for</span><span class="w"> </span>metadata.json.<span class="w"> </span>It<span class="w"> </span>will<span class="w"> </span>create<span class="w"> </span>empty<span class="w"> </span>layers<span class="w"> </span>from<span class="w"> </span>vector_layers<span class="w"> </span>property<span class="w"> </span>of<span class="w"> </span>metadata.json.
+<span class="w">                                            </span>Please<span class="w"> </span>use<span class="w"> </span>comma<span class="w"> </span><span class="o">(</span>,<span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="k">case</span><span class="w"> </span>multiple<span class="w"> </span>metadata.json<span class="w"> </span>require.
+-c,<span class="w"> </span>--composite-layers<span class="w">                       </span>If<span class="w"> </span>it<span class="w"> </span>is<span class="w"> </span>true,<span class="w"> </span>a<span class="w"> </span>single<span class="w"> </span>YAML<span class="w"> </span>will<span class="w"> </span>be<span class="w"> </span>generated<span class="w"> </span>with<span class="w"> </span>multiple<span class="w"> </span>layers.<span class="w"> </span>Default<span class="w"> </span>is<span class="w"> </span>false.
+-h,<span class="w"> </span>--help<span class="w">                                   </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+</pre></div>
+</div>
+</section>
+<section id="convert-existing-style-json">
+<h2>Convert existing <cite>style.json</cite><a class="headerlink" href="#convert-existing-style-json" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>charites<span class="w"> </span>convert<span class="w"> </span>-h
+Usage:<span class="w"> </span>charites<span class="w"> </span>convert<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>destination<span class="o">]</span>
+
+convert<span class="w"> </span>the<span class="w"> </span>style<span class="w"> </span>JSON<span class="w"> </span>to<span class="w"> </span>YAML
+
+Options:
+-h,<span class="w"> </span>--help<span class="w">  </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+</pre></div>
+</div>
+</section>
+<section id="build-style-json-from-style-yml">
+<h2>Build <cite>style.json</cite> from <cite>style.yml</cite><a class="headerlink" href="#build-style-json-from-style-yml" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>charites<span class="w"> </span>build<span class="w"> </span>-h
+Usage:<span class="w"> </span>charites<span class="w"> </span>build<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>destination<span class="o">]</span>
+
+build<span class="w"> </span>a<span class="w"> </span>style<span class="w"> </span>JSON<span class="w"> </span>from<span class="w"> </span>the<span class="w"> </span>YAML
+
+Options:
+-c,<span class="w"> </span>--compact-output<span class="w">                           </span>build<span class="w"> </span>a<span class="w"> </span>minified<span class="w"> </span>style<span class="w"> </span>JSON
+-w,<span class="w"> </span>--watch<span class="w">                                    </span>watch<span class="w"> </span>YAML<span class="w"> </span>and<span class="w"> </span>build<span class="w"> </span>when<span class="w"> </span>changed
+-u,<span class="w"> </span>--sprite-url<span class="w"> </span><span class="o">[</span>&lt;sprite<span class="w"> </span>url&gt;<span class="o">]</span><span class="w">                </span>url<span class="w"> </span>to<span class="w"> </span><span class="nb">set</span><span class="w"> </span>as<span class="w"> </span>the<span class="w"> </span>sprite<span class="w"> </span><span class="k">in</span><span class="w"> </span>style.json
+-i,<span class="w"> </span>--sprite-input<span class="w"> </span><span class="o">[</span>&lt;icon<span class="w"> </span>input<span class="w"> </span>directory&gt;<span class="o">]</span><span class="w">    </span>directory<span class="w"> </span>path<span class="w"> </span>of<span class="w"> </span>icon<span class="w"> </span><span class="nb">source</span><span class="w"> </span>to<span class="w"> </span>build<span class="w"> </span>icons.<span class="w"> </span>The<span class="w"> </span>default<span class="w"> </span>&lt;icon<span class="w"> </span>source&gt;<span class="w"> </span>is<span class="w"> </span><span class="sb">`</span>icons/<span class="sb">`</span>
+-o,<span class="w"> </span>--sprite-output<span class="w"> </span><span class="o">[</span>&lt;icon<span class="w"> </span>output<span class="w"> </span>directory&gt;<span class="o">]</span><span class="w">  </span>directory<span class="w"> </span>path<span class="w"> </span>to<span class="w"> </span>output<span class="w"> </span>icon<span class="w"> </span>files.<span class="w"> </span>The<span class="w"> </span>default<span class="w"> </span>&lt;icons<span class="w"> </span>destination&gt;<span class="w"> </span>is<span class="w"> </span>the<span class="w"> </span>current<span class="w"> </span>directory
+-h,<span class="w"> </span>--help<span class="w">                                     </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+</pre></div>
+</div>
+</section>
+<section id="realtime-editor-on-browser">
+<h2>Realtime editor on browser<a class="headerlink" href="#realtime-editor-on-browser" title="Link to this heading"></a></h2>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>charites<span class="w"> </span>serve<span class="w"> </span>-h
+Usage:<span class="w"> </span>charites<span class="w"> </span>serve<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span>&lt;source&gt;
+
+serve<span class="w"> </span>your<span class="w"> </span>map<span class="w"> </span>locally
+
+Options:
+-i,<span class="w"> </span>--sprite-input<span class="w"> </span><span class="o">[</span>&lt;icon<span class="w"> </span>input<span class="w"> </span>directory&gt;<span class="o">]</span><span class="w">  </span>directory<span class="w"> </span>path<span class="w"> </span>of<span class="w"> </span>icon<span class="w"> </span><span class="nb">source</span><span class="w"> </span>to<span class="w"> </span>build<span class="w"> </span>icons.<span class="w"> </span>The<span class="w"> </span>default<span class="w"> </span>&lt;icon
+<span class="w">                                             </span>source&gt;<span class="w"> </span>is<span class="w"> </span><span class="sb">`</span>icons/<span class="sb">`</span>
+--sdf<span class="w">                                        </span>Allows<span class="w"> </span>to<span class="w"> </span>use<span class="w"> </span>SDF<span class="w"> </span>sprite<span class="w"> </span><span class="k">in</span><span class="w"> </span>charites
+--port<span class="w"> </span><span class="o">[</span>port<span class="o">]</span><span class="w">                                </span>Specify<span class="w"> </span>custom<span class="w"> </span>port
+--vite-port<span class="w"> </span><span class="o">[</span>vitePort<span class="o">]</span><span class="w">                       </span>Specify<span class="w"> </span>custom<span class="w"> </span>port<span class="w"> </span><span class="k">for</span><span class="w"> </span>vite<span class="w"> </span>server
+--no-open<span class="w">                                    </span>Don<span class="err">'</span>t<span class="w"> </span>open<span class="w"> </span>the<span class="w"> </span>preview<span class="w"> </span><span class="k">in</span><span class="w"> </span>the<span class="w"> </span>default<span class="w"> </span>browser
+-h,<span class="w"> </span>--help<span class="w">                                   </span>display<span class="w"> </span><span class="nb">help</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="nb">command</span>
+</pre></div>
+</div>
+<p>Charites has fifth options for <cite>serve</cite> command.</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">--sprite-input</span></code> - If you are building icon spritesheets with Charites, you can specify the directory of SVG files to compile here. See the <code class="docutils literal notranslate"><span class="pre">build</span></code> command for more information.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--sdf</span></code> - if this option is used together with <code class="docutils literal notranslate"><span class="pre">--sprite-input</span></code>, the viewer will generate SDF sprite. If the option is not specified, non SDF sprite will be generated.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--port</span></code> - Set http server's port number. When not specified, the default is 8080.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--vite-port</span></code> - Set Vite server's port number. When not specified, the default is 5137.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">--no-open</span></code> - If this option is used, the preview will not be opened in the default browser. This is useful when you want to use the preview in a headless environment.</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Usage" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="examples.html" class="btn btn-neutral float-right" title="Examples" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2022, The United Nations Vector Tile Toolkit.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
