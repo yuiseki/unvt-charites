@@ -25,6 +25,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # https://unvt.github.io/charites/ upstream, https://<owner>.github.io/<repo>/ in a fork
+      DOCS_SITE: https://${{ github.repository_owner }}.github.io
+      DOCS_BASE: /${{ github.event.repository.name }}
     defaults:
       run:
         working-directory: docs

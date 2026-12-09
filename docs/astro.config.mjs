@@ -3,7 +3,11 @@ import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-const base = '/charites';
+// The site URL and base path default to the upstream GitHub Pages site
+// (unvt/charites). CI sets them from the repository so that a fork can
+// publish a preview, for example https://<owner>.github.io/<repo>/.
+const site = process.env.DOCS_SITE ?? 'https://unvt.github.io';
+const base = process.env.DOCS_BASE ?? '/charites';
 
 /**
  * Redirects for the page URLs of the former Sphinx site that have no page
@@ -29,7 +33,7 @@ function legacyRedirects() {
 }
 
 export default defineConfig({
-  site: 'https://unvt.github.io',
+  site,
   base,
   build: { format: 'file' },
   redirects: legacyRedirects(),

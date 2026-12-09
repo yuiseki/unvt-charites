@@ -7,7 +7,8 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, posix, relative } from 'node:path';
 
-const BASE = '/charites/';
+// Same default as astro.config.mjs; CI sets DOCS_BASE for forks.
+const BASE = `${(process.env.DOCS_BASE ?? '/charites').replace(/\/$/, '')}/`;
 const docsDir = new URL('..', import.meta.url).pathname;
 const distDir = process.argv[2] ?? join(docsDir, 'dist');
 const errors = [];
