@@ -1,49 +1,39 @@
 # charites-docs
 
-This is documentation website for charites. It uses sphinx. Please also see https://www.sphinx-doc.org/en/master/tutorial/getting-started.html.
+This is the documentation website for charites, published at https://unvt.github.io/charites/. It is built with [Astro Starlight](https://starlight.astro.build/).
 
 ## Install
 
+Node.js 24 is recommended (Astro requires Node.js 22.12 or later).
+
 ```bash
-python -m pip install --upgrade pip
-pip install pipenv
-pipenv install
+cd docs
+npm install
 ```
+
+## Write
+
+Pages are Markdown files in `src/content/docs/`. The sidebar is configured in `astro.config.mjs`.
+
+```bash
+npm run dev
+```
+
+Open http://localhost:4321/charites/ to preview your changes.
 
 ## Build
 
-- for production
-
 ```bash
-pipenv run build
+npm run build
+npm test
 ```
 
-- development
+`npm run build` writes the site to `dist/`. `npm test` checks the built site: every page URL of the former Sphinx site (listed in `tests/legacy-urls.txt`) must still exist, and every redirect and internal link must point to an existing page.
 
-```bash
-pipenv run dev
-```
+## Translations
 
-open http://127.0.0.1:8000
+The documentation is available in English, Japanese (`src/content/docs/ja/`) and French (`src/content/docs/fr/`).
 
-## for i18n
+To translate a page, copy the English Markdown file to the same path under the language folder and translate it. Pages that are not translated yet are shown in English with a notice.
 
-Install [transifex CLI](https://developers.transifex.com/docs/cli) in your local machine
-
-```bash
-curl -o- https://raw.githubusercontent.com/transifex/cli/master/install.sh | bash
-```
-
-```bash
-# initialise (only first time)
-$tx init
-
-# update transifex
-$make transifex_sync
-
-# pull from transifex
-$make transifex_pull
-
-# craete html
-$make html
-```
+To add a language, add it to `locales` in `astro.config.mjs` and create its folder.

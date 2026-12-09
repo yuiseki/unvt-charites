@@ -29,4 +29,4 @@ charites help
 
 ## Translation of charites documentation
 
-Please join our charites-docs project in transifex from [here](https://www.transifex.com/unvt/charites-docs). Welcome to translate documentations in other languages.
+Translations of the documentation are Markdown files under `docs/src/content/docs/<language>/`. Welcome to translate documentations in other languages: see [docs/README.md](../docs/README.md#translations) for how to translate a page.

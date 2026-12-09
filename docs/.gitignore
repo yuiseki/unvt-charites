@@ -1,11 +1,3 @@
-# Astro / Starlight
 dist/
 node_modules/
 .astro/
-
-# Sphinx (to be removed with the Sphinx sources)
-build/
-.venv/
-/i18n/
-tx
-LICENSE
